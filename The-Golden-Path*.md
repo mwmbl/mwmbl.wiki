@@ -1,6 +1,3 @@
-The Golden Path*
-===============
-
 Web Search is the gateway to humanity's knowledge. What could be a more noble cause than freeing this gateway from the clutches of profit-seeking monopolies?
 
 There are many obstacles, but there is a way: The Golden Path.
