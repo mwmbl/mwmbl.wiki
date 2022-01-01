@@ -2,7 +2,7 @@
 1. [I'd like to contribute, where do I begin?](#id-like-to-contribute-where-do-i-begin)
 1. [How do I set up a local python virtual environment?](#how-do-i-set-up-a-local-python-virtual-environment)
 1. [How do I get an instance of the mwmbl server running via Docker?](#how-do-i-get-an-instance-of-the-mwmbl-server-running-via-docker)
-1. [How do I get an instance of the mwmbl server running locally?]()
+1. [How do I get an instance of the mwmbl server running locally?](#how-do-i-get-an-instance-of-the-mwmbl-server-running-locally)
 
 # Answers
 
