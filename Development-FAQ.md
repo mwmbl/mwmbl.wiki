@@ -1,5 +1,5 @@
 # Questions
-1. [How do I get an instance of the mwmbl server running via Docker?](how-do-i-get-an-instance-of-the-mwmbl-server-running-via-docker)
+1. [How do I get an instance of the mwmbl server running via Docker?](#how-do-i-get-an-instance-of-the-mwmbl-server-running-via-docker)
 
 # Answers
 
