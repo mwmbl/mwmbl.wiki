@@ -14,7 +14,7 @@ TODO
 ### How do I set up a local python virtual environment?
 Setting up a virtual environment is the recommended way to get started with developing a python project. A virtual environment lets you develop and install python dependencies in isolation without having dependency conflicts with other python projects that you might be using or developing simultaneously.
 
-If you are already an experienced python programmer, feel free to create a virtual environment with `python>=3.9` using your preferred environment management tool. If you are a beginner, are some common ways to create a virtual environment quickly. 
+If you are already an experienced python programmer, feel free to create a virtual environment with `python>=3.9` using your preferred environment management tool. If you are a beginner, here are some common ways to create a virtual environment quickly. 
 
 The following list of creating & activating environments is not exhaustive. We will use the commands `python` & `pip`, but in your case they might be referred to as `python3` & `pip3`.
 
