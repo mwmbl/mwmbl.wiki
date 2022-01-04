@@ -18,3 +18,11 @@ We will maintain two lists in local storage:
  - A list of URLs to be crawled
  - A list of (URL, title, extract) triples to be sent to the Mwmbl central server
 
+Each time a new page is crawled:
+ - The page to be crawled is chosen at random from the list of URLs to crawl
+ - The body text is extracted using the [jusText](https://github.com/miso-belica/jusText) algorithm or similar
+ - Links are extracted _from the body text only_. This will hopefully increase the quality of extracted links.
+ - The (URL, title, extract) triple is appended to the list of triples
+ - The newly crawled URL is removed from the list of URLs
+ - The newly extracted URLs are appended to the list of URLs to crawl
+ - If the length of the URL list exceeds some limit, then the oldest URLs (at the beginning of the list) are removed to keep it within the limit
