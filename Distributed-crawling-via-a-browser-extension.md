@@ -28,3 +28,7 @@ Each time a new page is crawled:
  - If the length of the URL list exceeds some limit, then the oldest URLs (at the beginning of the list) are removed to keep it within the limit
 
 When the total number of triples exceeds some limit, they are sent to the Mwmbl server and the list is cleared.
+
+### Possible variations
+
+In addition to storing the URL, title and extract, we can also store the extracted URLs. This will help with implementing a variation of PageRank.
