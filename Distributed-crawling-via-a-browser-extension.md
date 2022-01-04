@@ -26,3 +26,5 @@ Each time a new page is crawled:
  - The newly crawled URL is removed from the list of URLs
  - The newly extracted URLs are appended to the list of URLs to crawl
  - If the length of the URL list exceeds some limit, then the oldest URLs (at the beginning of the list) are removed to keep it within the limit
+
+When the total number of triples exceeds some limit, they are sent to the Mwmbl server and the list is cleared.
