@@ -12,5 +12,9 @@ The batches will contain compressed lists of URLs, titles and extracts.
 Design
 ------
 
-The extension will store intermediate crawl information in the [extension local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local). We only have get and set operations available.
+The extension will store intermediate crawl information in the [extension local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local). We only have get and set operations available. The total amount of space is 5Mb by default, although we can request unlimited storage, we shouldn't need it for now.
+
+We will maintain two lists in local storage:
+ - A list of URLs to be crawled
+ - A list of (URL, title, extract) triples to be sent to the Mwmbl central server
 
