@@ -3,3 +3,8 @@ The idea for a distributed crawler is very simple. It is based on the assumption
 Each crawler will crawl independently and maintain its own list of URLs to crawl, extracted from pages it has already crawled. The crawler will be implemented as a browser extension that can be installed by volunteers.
 
 The crawler is also responsible for preprocessing the page data, extracting the useful text from the page and the title. These will be batched up and sent periodically to a central server. The role of the central server is to simply store these batches in S3 for indexing.
+
+Output
+------
+
+The batches will contain compressed lists of URLs, titles and extracts.
