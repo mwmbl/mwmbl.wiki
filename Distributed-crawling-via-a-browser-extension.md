@@ -8,3 +8,9 @@ Output
 ------
 
 The batches will contain compressed lists of URLs, titles and extracts.
+
+Design
+------
+
+The extension will store intermediate crawl information in the [extension local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local). We only have get and set operations available.
+
