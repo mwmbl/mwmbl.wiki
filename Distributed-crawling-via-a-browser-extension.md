@@ -14,6 +14,8 @@ Design
 
 The extension will store intermediate crawl information in the [extension local storage](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/local). We only have get and set operations available. The total amount of space is 5Mb by default, although we can request unlimited storage, we shouldn't need it for now.
 
+We make use of a curated set of domains. Eventually these will be curated by the community. For now, they are those that have a high average score on Hacker News (known as HN top domains).
+
 We will maintain two lists in local storage:
  - A list of URLs to be crawled
  - A list of (URL, title, extract) triples to be sent to the Mwmbl central server
@@ -24,7 +26,7 @@ Each time a new page is crawled:
  - Links are extracted _from the body text only_. This will hopefully increase the quality of extracted links.
  - The (URL, title, extract) triple is appended to the list of triples
  - The newly crawled URL is removed from the list of URLs
- - The newly extracted URLs are appended to the list of URLs to crawl
+ - If the domain of the URL belongs to the curated set of domains, then the newly extracted URLs are appended to the list of URLs to crawl. This means we can crawl domains outside the curated set, but only ones that are linked from a page within the curated set.
  - If the length of the URL list exceeds some limit, then the oldest URLs (at the beginning of the list) are removed to keep it within the limit
 
 When the total number of triples exceeds some limit, they are sent to the Mwmbl server and the list is cleared.
