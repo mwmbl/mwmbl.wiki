@@ -34,3 +34,13 @@ When the total number of triples exceeds some limit, they are sent to the Mwmbl 
 ### Possible variations
 
 In addition to storing the URL, title and extract, we can also store the extracted URLs. This will help with implementing a variation of PageRank.
+
+Spam Prevention
+---------------
+
+Spam prevention at Mwmbl is critical because without it, bad actors will harm the quality of our results for their own benefit. In order to benefit, they need two things to happen:
+ - The page they wish to promote needs to be crawled by one of our distributed crawlers
+ - The page needs to rank for the queries they care about
+
+Thus the crawler provides the first line of defence against spam, with the ranking algorithm providing the second. It is likely that we will not be able to remove all spam, so we will rely on our community and mechanisms of trust to quickly identify spam and its sources, limiting exposure to it as much as possible.
+
