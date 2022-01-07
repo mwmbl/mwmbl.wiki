@@ -57,5 +57,7 @@ We can identify reliable actors by analysing data stored against their hash. We 
 
 ### Phase two
 
-The second phase of spam prevention is more involved and requires a centralised database.
+The second phase of spam prevention is done online, which means we can prevent spam being stored in long term storage.
+
+This method is more involved and requires a centralised database. Crawlers are given a "crawler trust score" that depends on how long they have been crawling and how well their crawled data agrees with other trusted crawlers. URLs are assigned to crawlers by the central server. Each URL is assigned to at least two crawlers where at least one has a high trust score. Only data that is agreed between at least two crawlers is saved to long term storage.
 
