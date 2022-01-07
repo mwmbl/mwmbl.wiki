@@ -44,3 +44,18 @@ Spam prevention at Mwmbl is critical because without it, bad actors will harm th
 
 Thus the crawler provides the first line of defence against spam, with the ranking algorithm providing the second. It is likely that we will not be able to remove all spam, so we will rely on our community and mechanisms of trust to quickly identify spam and its sources, limiting exposure to it as much as possible.
 
+### Phase one
+
+In phase one, we will provide simple measures to mitigate spam, but accept that some spam will be crawled. We will rely on post-processing to identify spam that has been crawled, and may even keep the algorithms for detecting spam offline secret to help in the fight against it. The measures we take will be:
+ - Limit the number of requests by IP address, storing IP addresses in memory only
+ - Require each crawler to provide an ID generated locally by the crawler. We will store a cryptographic hash of this ID along with the batch in long term storage.
+ - Verify the format of each batch to ensure it meets our criteria
+
+Since all the data will be publicly available, there is a risk that an attacker may attempt to impersonate a reliable crawler. Storing the hash of the ID makes it harder for an attacker to fake their identity, since they will not know the original ID that generated the hash. This means that we can be reasonably sure that data labelled with the same hash originated from the same crawler. Thus the vast majority of crawl data will not be corrupted by spam.
+
+We can identify reliable actors by analysing data stored against their hash. We can re-retrieve crawled URLs ourselves and do a comparison of the crawled data.
+
+### Phase two
+
+The second phase of spam prevention is more involved and requires a centralised database.
+
