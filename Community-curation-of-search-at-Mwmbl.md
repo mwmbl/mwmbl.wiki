@@ -20,4 +20,11 @@ For any given (query, page) pair we will have the following values:
 
 Thus we will have a total of 8 values for each page. These also need to be combined with relevance scores from the retrieval engine. We can probably start off with some heuristics for combining these scores, and use ML at a later point.
 
+User reputation
+---------------
 
+User reputation is proposed as a tool to prevent spam. Votes from users with high reputation are given more weight in the ranking than votes from users with low reputation.
+
+The idea is that users that are the first to identify a good or bad result should be rewarded. We cannot reward users for following previous users' votes since that is easy to game/automate.
+
+Instead, the *first* user that votes in accordance with the eventual majority is rewarded. So if a page is upvoted once by user 1, and then downvoted by user 2, user 1 will be rewarded if the eventual score of the page is "good" and user 2 will be rewarded if the eventual score is "bad". All other users will not get any reward. Users that cast a lot of first votes at random should also be penalized to prevent spamming.
