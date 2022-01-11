@@ -10,4 +10,14 @@ The results page will have up and down arrows similar to Stack Overflow that all
 Aggregating votes
 -----------------
 
-The hope is that we can distinguish sites that are generally bad quality because they will be downvoted across all queries.
+The hope is that we can distinguish pages that are generally bad quality because they will be downvoted across all queries. "Good" pages are ones that are good for some queries (not necessarily all).
+
+For any given (query, page) pair we will have the following values:
+ - Number of times the page has been upvoted and downvoted for the query
+ - Number of times the associated domain has been upvoted and downvoted for the query
+ - Number of times the page has been upvoted and downvoted in general
+ - Number of times the associated domain has been upvoted and downvoted in general
+
+Thus we will have a total of 8 values for each page. These also need to be combined with relevance scores from the retrieval engine. We can probably start off with some heuristics for combining these scores, and use ML at a later point.
+
+
