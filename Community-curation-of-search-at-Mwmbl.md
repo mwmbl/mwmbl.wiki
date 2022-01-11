@@ -7,6 +7,11 @@ The results page will have up and down arrows similar to Stack Overflow that all
  - The semantics of an upvote is "I think this page is relevant to the query and provides good quality content"
  - The semantics of a downvote is "I think this page is irrelevant to the query OR provides bad quality content"
 
+Alternative voting UX
+---------------------
+
+The results on the page will be movable, and also have an "X" to remove them. This allows users to rank them in their preferred order and remove irrelevant results, giving us much more detailed feedback on results pages than simple up/down votes.
+
 Aggregating votes
 -----------------
 
