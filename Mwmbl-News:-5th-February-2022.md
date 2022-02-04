@@ -1,4 +1,4 @@
-So much has happened since I originally posted Mwmbl on Hacker News back on 26th December 2021. This is a summary of our major achievements since then. It is also a request for your help to propel Mwmbl to the next level and make it a search engine worth using!
+So much has happened since I originally posted [Mwmbl](https://mwmbl.org) on Hacker News back on 26th December 2021. This is a summary of our major achievements since then. It is also a request for your help to propel Mwmbl to the next level and make it a search engine worth using!
 
 ## Community
 
