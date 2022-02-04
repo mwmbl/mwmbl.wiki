@@ -12,9 +12,12 @@ Mwmbl is now a real community:
 We have built:
  - A beautiful new front end, designed and implemented by [Colin Espinas](https://github.com/orgs/mwmbl/people/ColinEspinas). This is now in its own repo at https://github.com/mwmbl/front-end and hosted on GitHub pages.
  - Our own distributed web crawler, implemented as a [Firefox extension](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/) and central server. Repos are at https://github.com/mwmbl/crawler-extension and https://github.com/mwmbl/crawler-server.
+ - A new search index roughly three times as big as the one released on 26th December last year, but built solely from data crawled using our own crawler.
  - An evaluation framework that evaluates against Bing results as a gold standard at https://github.com/mwmbl/rankeval.
 
 ## Financials
 
  - We are now accepting donations through the [Open Source Collective](https://opencollective.com/mwmbl)
- - Total costs for hosting from 26th December 2021 to date have been £0.56
+ - Current income from donations is $5 a month
+ - Total costs for hosting from 26th December 2021 to date have been £0.52 (I am planning a separate post on how we manage to keep costs so low)
+[[/images/financials-feb-2022.png]]
