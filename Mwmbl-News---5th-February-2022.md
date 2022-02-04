@@ -25,7 +25,7 @@ We have built:
 ## Help needed!
 
 How you can help:
- - [Help us crawl the web](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/)
+ - [Crawl the web](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/)
  - [Donate some money](https://opencollective.com/mwmbl) towards
    hosting costs and supporting our volunteers
  - Give feedback/suggestions
