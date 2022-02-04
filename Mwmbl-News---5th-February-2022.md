@@ -6,3 +6,10 @@ Mwmbl is now a real community:
  - We have 16 members on our [Matrix chat server](https://matrix.to/#/#mwmbl:matrix.org). Although the community is small, it is active, with over 2,000 messages sent since the beginning of the year.
  - Five contributors contributing to over 20 closed pull requests across all our repositories
  - Over 30 issues created
+
+## Achievements
+
+We have built:
+ - A beautiful new front end, designed and implemented by [Colin Espinas](https://github.com/orgs/mwmbl/people/ColinEspinas). This is now in its own repo at https://github.com/mwmbl/front-end and hosted on GitHub pages.
+ - Our own distributed web crawler, implemented as a [Firefox extension](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/) and central server. Repos are at https://github.com/mwmbl/crawler-extension and https://github.com/mwmbl/crawler-server.
+ - An evaluation framework that evaluates against Bing results as a gold standard at https://github.com/mwmbl/rankeval.
