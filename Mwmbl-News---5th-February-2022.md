@@ -21,3 +21,12 @@ We have built:
  - Current income from donations is $5 a month
  - Total costs for hosting from 26th December 2021 to date have been £0.52 (I am planning a separate post on how we manage to keep costs so low)
 [[/images/financials-feb-2022.png]]
+
+## Help needed!
+
+How you can help:
+ - [Help us crawl the web](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/)
+ - [Donate some money](https://opencollective.com/mwmbl) towards
+   hosting costs and supporting our volunteers
+ - Give feedback/suggestions
+ - Help out with development of the engine itself
