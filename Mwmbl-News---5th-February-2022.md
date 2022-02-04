@@ -13,3 +13,8 @@ We have built:
  - A beautiful new front end, designed and implemented by [Colin Espinas](https://github.com/orgs/mwmbl/people/ColinEspinas). This is now in its own repo at https://github.com/mwmbl/front-end and hosted on GitHub pages.
  - Our own distributed web crawler, implemented as a [Firefox extension](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/) and central server. Repos are at https://github.com/mwmbl/crawler-extension and https://github.com/mwmbl/crawler-server.
  - An evaluation framework that evaluates against Bing results as a gold standard at https://github.com/mwmbl/rankeval.
+
+## Financials
+
+ - We are now accepting donations through the [Open Source Collective](https://opencollective.com/mwmbl)
+ - Total costs for hosting from 26th December 2021 to date have been £0.56
