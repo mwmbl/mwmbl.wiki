@@ -1,5 +1,7 @@
 So much has happened since I originally posted [Mwmbl](https://mwmbl.org) on Hacker News back on 26th December 2021. This is a summary of our major achievements since then. It is also a request for your help to propel Mwmbl to the next level and make it a search engine worth using!
 
+_Disclaimer: the search results are still rubbish! This is mainly because we have a **very** small index (about 120,000 pages). Help us [crawl the web](https://addons.mozilla.org/en-GB/firefox/addon/mwmbl-web-crawler/) to make it better! Once we have a decent number of pages, ranking will become a priority._
+
 ## Community
 
 Mwmbl is now a real community:
