@@ -54,4 +54,10 @@ How you can help:
  - [Donate some money](https://opencollective.com/mwmbl) towards
    hosting costs and supporting our volunteers
  - Give feedback/suggestions
- - Help out with development of the engine itself
+
+Some issues you may be able to contribute to:
+ - [Building a bigger evaluation dataset](https://github.com/mwmbl/rankeval/issues/1)
+ - [Fix our Opensearch implementation](https://github.com/mwmbl/mwmbl/issues/2)
+ - [Automate rebuilding index](https://github.com/mwmbl/mwmbl/issues/43)
+ - [Automate building the crawler extension](https://github.com/mwmbl/crawler-extension/issues/5)
+ - [Get the crawler working on Chrome](https://github.com/mwmbl/crawler-extension/issues/9)
