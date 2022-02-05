@@ -1,3 +1,1 @@
-Welcome to the mwmbl wiki!
-
-TBD
+Welcome to the Mwmbl wiki! Check out our [latest news](https://github.com/mwmbl/mwmbl/wiki/Mwmbl-News:-February-2022#help-needed) or see the [Development FAQ](https://github.com/mwmbl/mwmbl/wiki/Development-FAQ).
