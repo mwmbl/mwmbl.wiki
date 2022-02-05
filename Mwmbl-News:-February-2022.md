@@ -61,3 +61,4 @@ Some issues you may be able to contribute to:
  - [Automate rebuilding index](https://github.com/mwmbl/mwmbl/issues/43)
  - [Automate building the crawler extension](https://github.com/mwmbl/crawler-extension/issues/5)
  - [Get the crawler working on Chrome](https://github.com/mwmbl/crawler-extension/issues/9)
+ - [Design a colour scheme](https://github.com/mwmbl/mwmbl/issues/44)
