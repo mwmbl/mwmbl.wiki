@@ -7,9 +7,7 @@
 # Answers
 
 ### I'd like to contribute, where do I begin?
-There are many ways to contribute and we appreciate any contribution no matter how small.
-
-TODO
+There are many ways to contribute and we appreciate any contribution no matter how small. Check out the issues on the various repos for something you think you could take on comfortably, or get in touch on Matrix.
 
 ### How do I set up a local python virtual environment?
 Setting up a virtual environment is the recommended way to get started with developing a python project. A virtual environment lets you develop and install python dependencies in isolation without having dependency conflicts with other python projects that you might be using or developing simultaneously.
