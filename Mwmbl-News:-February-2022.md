@@ -36,6 +36,17 @@ We started off using [Common Crawl](https://commoncrawl.org/) data since it was 
 
 The Mwmbl crawler leverages our volunteers' spare compute capacity and bandwidth to retrieve and preprocess pages. Because the preprocessing is performed on the volunteer's computer, it saves us considerable computing costs, and also reduces the amount our volunteers upload to our server since they only send an extract from each page.
 
+### Building our crawler on Chrome is going to be difficult
+
+Google have recently changed their policy to require all new extensions in the Chrome store to be using [manifest v3](https://developer.chrome.com/docs/extensions/mv3/intro/). From my current research and experiments so far, it is not possible to have continuously running background tasks in this new framework, without some kind of visual feedback for the user, such as an open tab.
+
+### Our current limiting factor is how much we've crawled, not ranking
+
+We've been mainly focusing on crawling, without paying much attention to ranking, although commenters on our last HN submission rightly pointed out that there was plenty of room for improvement there. To try and quantify this, we built an evaluation framework that compares our results to a "gold standard" extracted from Bing results (at some point we would like to have a community built gold standard).
+
+To get a handle on how much crawling vs ranking was contributing to our performance, we evaluated an "oracle" ranker that knew the correct order for pages in the gold standard, but only returned them if they were in our index. In December 2021, our [NDCG score](https://en.wikipedia.org/wiki/Discounted_cumulative_gain#Normalized_DCG) using the oracle was 0.05; now it is 0.1. This is the upper bound on what we could achieve if we have perfect ranking - a good indication that our focus should probably still be on crawling right now.
+
+
 ## Help needed!
 
 How you can help:
