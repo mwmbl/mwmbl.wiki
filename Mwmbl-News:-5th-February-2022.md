@@ -32,7 +32,9 @@ The reaction to my post on Hacker News was clear evidence that the idea of a non
 
 ### Common Crawl data is costly to use
 
-We started off using [Common Crawl](https://commoncrawl.org/) data since it was readily available. However there is so much of it, that filtering it for our use case proved to be a significant cost.
+We started off using [Common Crawl](https://commoncrawl.org/) data since it was readily available. However there is so much of it, that filtering and preprocessing it for our use case proved to be a significant cost. Because of the way it is implemented, retrieving a specific page from Common Crawl's S3 repository is fairly slow, of a comparable order of time to retrieving the original page itself. This was the motivation to switching to our own crawler.
+
+The Mwmbl crawler leverages our volunteers' spare compute capacity and bandwidth to retrieve and preprocess pages. Because the preprocessing is performed on the volunteer's computer, it saves us considerable computing costs, and also reduces the amount our volunteers upload to our server since they only send an extract from each page.
 
 ## Help needed!
 
