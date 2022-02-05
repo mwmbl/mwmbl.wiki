@@ -24,6 +24,16 @@ We have built:
  - Total costs for hosting from 26th December 2021 to date have been £0.52 (I am planning a separate post on how we manage to keep costs so low)
 [[/images/financials-feb-2022.png]]
 
+## Learnings
+
+### People care about the idea
+
+The reaction to my post on Hacker News was clear evidence that the idea of a non-profit search engine resonated with many people. And some people care enough about the idea to devote significant amounts of time to helping make it work.
+
+### Common Crawl data is costly to use
+
+We started off using [Common Crawl](https://commoncrawl.org/) data since it was readily available. However there is so much of it, that filtering it for our use case proved to be a significant cost.
+
 ## Help needed!
 
 How you can help:
