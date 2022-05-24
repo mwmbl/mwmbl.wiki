@@ -6,7 +6,7 @@ In the new approach, each client crawler will be given a list of URLs to crawl b
 
 ## Data Design
 
-We will need the following tables:
+For now, we plan to use Postgres to store the information about URL crawl status. We will need at least the following tables:
 
  - URLs: for each URL whether we have crawled or queued it, or it is currently assigned to a user
    - URL (primary key)
