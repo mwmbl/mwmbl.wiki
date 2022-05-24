@@ -17,3 +17,14 @@ We will need the following tables:
    - User ID
    - URL - primary key is (user, URL) pair
    - Date assigned
+
+Behaviour:
+
+ - When requested by the client, items are popped from the queue and assigned to the user in the "in progress" table, and their status is updated in the URLs table
+ - When a newly crawled page is sent by the client, the extracted URLs are examined
+   - Check the "in progress" table to confirm that this URL was indeed given to the client, if not, discard it
+   - Check the URL table to see if the extracted URL is new
+   - If it is new or the date it was last updated exceeds some threshold:
+      - Add it to the URL table with a status of "queued"
+      - Add it to the queue of URLs to crawl
+   - Add it to the queue of URLs to crawl
