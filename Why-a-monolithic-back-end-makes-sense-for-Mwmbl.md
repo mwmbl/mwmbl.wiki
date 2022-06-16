@@ -44,3 +44,11 @@ It has the following downsides though:
  - It is harder to scale components as necessary. For example, if more resources are needed for indexing, then that might require a code change, for example to increase the number of threads used for indexing.
  - We have to worry about concurrency issues. If the indexer is writing to the same index that the search results server is reading from, then it could try and read a page at the same time that we're trying to write to it.
 
+### Managing concurrency
+
+There are several possible solutions here:
+ - Use per-page read-write locks to keep track of who is reading from or writing to what. This adds considerable complexity to the code and also increases the memory requirements slightly.
+ - Write to a new local index, then tell the search results server to switch to the new one. This doubles the hard disk usage.
+ - Allow concurrent read-writes, expect random failures, and retry when they occur. Manage the writes so that concurrent read-writes are rare.
+
+The last option is currently the most attractive. As batches come in, we can keep track of which pages need to be updated. We then prioritise pages by those with the most updates, and update them one page at a time. Then the probability of a concurrent read-write would be less than 1/NUM_PAGES.
