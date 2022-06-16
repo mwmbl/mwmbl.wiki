@@ -9,4 +9,26 @@ In the case of Mwmbl, we plan to process _a lot_ of data. Our medium term goal i
 
 Our current goal is to be able to get a page that has been crawled by one of our volunteer's Firefox extension available in search, ideally fairly quickly. We need to automate the manual indexing step.
 
-The obvious solution is just to automate the indexing step on a new server.
+Solution 1: automate the indexing as a new process on its own server(s)
+-----------------------------------------------------------------------
+
+Benefits:
+ - The indexing process can be scaled up or down as required
+ - Indexing code can be updated independently of crawling and serving search results
+
+Downsides:
+ - Adds another thing to deploy, making deployment and maintenance more complex
+ - Requires moving a lot of data around
+
+The last point specifically is what originally motivated the idea of a monolithic back-end. In particular:
+ - We need to read the crawled batches in Backblaze
+ - Once the new index is created, we need to somehow transfer it to the search results server
+
+At the moment, the amounts of data being crawled are so small that transferring the data does not seem costly. Nevertheless, it can still take minutes to sync the data from Backblaze to local storage, and that is just with one or two crawler clients active. With hundreds or thousands of clients it will become a major cost.
+
+Similarly, we are building a very small (500Mb) index. When that grows to 10Tb, moving it regularly from the indexing server to the search results server will seem very wasteful.
+
+The halfway-house solution
+--------------------------
+
+Another option is to combine the crawler and indexer, but keep the search results server separate.
