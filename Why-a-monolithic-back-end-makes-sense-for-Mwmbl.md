@@ -28,7 +28,19 @@ At the moment, the amounts of data being crawled are so small that transferring 
 
 Similarly, we are building a very small (500Mb) index. When that grows to 10Tb, moving it regularly from the indexing server to the search results server will seem very wasteful.
 
-The halfway-house solution
---------------------------
+Solution 2: The halfway-house solution
+--------------------------------------
 
-Another option is to combine the crawler and indexer, but keep the search results server separate.
+Another option is to combine the crawler and indexer, but keep the search results server separate. This would eliminate the need to transfer data from Backblaze to the server (except on a new deployment), but still require syncing the index with the search results server.
+
+Solution 3: The monolith
+------------------------
+
+In this solution, we have a single server for crawler coordination, indexing and search results serving. The front-end and crawler clients obviously remain separate.
+
+This solution has the benefit that no data has to be moved between servers, reducing costs and our dependency on proprietary storage solutions (Backblaze).
+
+It has the following downsides though:
+ - It is harder to scale components as necessary. For example, if more resources are needed for indexing, then that might require a code change, for example to increase the number of threads used for indexing.
+ - We have to worry about concurrency issues. If the indexer is writing to the same index that the search results server is reading from, then it could try and read a page at the same time that we're trying to write to it.
+
