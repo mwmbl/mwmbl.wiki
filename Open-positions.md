@@ -1,4 +1,4 @@
-If you're interested in fulfilling one of these roles, get in touch via the [matrix server](https://matrix.to/#/#mwmbl:matrix.org) or send an email to [info@mwmbl.org](mailto:info@mwmbl.org) explaining why you're interested in the role. All of these are voluntary, unpaid roles, but could transition to paid roles in the event we get some funding.
+If you're interested in fulfilling one of these roles, get in touch via the [matrix server](https://matrix.to/#/#mwmbl:matrix.org) or send an email to [admin@mwmbl.org](mailto:admin@mwmbl.org) explaining why you're interested in the role. All of these are voluntary, unpaid roles, but could transition to paid roles in the event we get some funding.
 
 The selection process will be a 30 minute online chat with myself (Daoud Clarke).
 
