@@ -1,7 +1,30 @@
 You will need a webserver with root access.
  - Log in as root
- - [Install Dokku](https://dokku.com/docs/getting-started/installation/)
+ - [Install Dokku](https://dokku.com/docs/getting-started/installation/):
 ```
 wget https://raw.githubusercontent.com/dokku/dokku/v0.27.7/bootstrap.sh
 DOKKU_TAG=v0.27.7 bash bootstrap.sh
+```
+ - Set up SSH key and domain:
+```
+# usually your key is already available under the current user's `~/.ssh/authorized_keys` file
+cat ~/.ssh/authorized_keys | dokku ssh-keys:add admin
+
+# you can use any domain you already have access to
+# this domain should have an A record or CNAME pointing at your server's IP
+dokku domains:set-global <YOUR_DOMAIN>
+
+# you can also use the ip of your server
+dokku domains:set-global <YOUR_IP_ADDRESS>
+```
+ - Set secrets:
+```
+dokku config:set api.mwmbl.org MWMBL_APPLICATION_KEY=<S3_APPLICATION_KEY> MWMBL_KEY_ID=<S3_KEY_ID>
+```
+The secrets are the keys for storing data in long-term storage, which needs to implement S3 interface (currently we are using Backblaze).
+ - Install and configure Postgresql:
+```
+dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
+dokku postgres:create mwmbl-database
+dokku postgres:link mwmbl-database api.mwmbl.org
 ```
