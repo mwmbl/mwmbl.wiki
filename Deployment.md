@@ -28,3 +28,13 @@ dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
 dokku postgres:create mwmbl-database
 dokku postgres:link mwmbl-database api.mwmbl.org
 ```
+ - From your local machine, in a local copy of the git repo:
+```
+git remote add dokku dokku@<REMOTE_DOMAIN_OR_IP_ADDRESS>:api.mwmbl.org
+git push dokku master
+```
+This should deploy `master` to your remote machine.
+ - On the machine, check the logs to see it is working:
+```
+dokku logs api.mwmbl.org -t
+```
