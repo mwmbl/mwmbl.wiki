@@ -8,6 +8,8 @@ Someone who knows how to raise money for non-profits, and is willing to spend ti
 
 ### Marketing manager
 
+*This post has now been filled*
+
 Someone who groks what we're doing and wants to further our cause by telling as many people as possible about it. We need volunteers to install our Firefox extension so that we can crawl more of the web. We are currently crawling over 300,000 pages a day with about 15 volunteers. Our current goal is to crawl a billion pages a month, which means we need at least 1,600 extension users.
 
 You can do this by writing blog posts, social media marketing, or whatever it takes to get there!
