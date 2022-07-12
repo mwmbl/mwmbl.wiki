@@ -34,7 +34,23 @@ git remote add dokku dokku@<REMOTE_DOMAIN_OR_IP_ADDRESS>:api.mwmbl.org
 git push dokku master
 ```
 This should deploy `master` to your remote machine.
- - On the machine, check the logs to see it is working:
+ - On the remote machine, check the logs to see it is working:
 ```
 dokku logs api.mwmbl.org -t
+```
+ - Start an interactive shell on the remote machine and get the database URL:
+```
+docker exec -it api.mwmbl.org.web.1 /bin/bash
+```
+ - In the running Docker image
+```
+apt install postgresql-client
+```
+ - Get the database URL from the running Docker image:
+```
+echo $DATABASE_URL
+```
+ - Directly run postgres client on the Docker image
+```
+docker exec -e PGPASSWORD=<PASSWORD> -it api.mwmbl.org.web.1 psql -h dokku-postgres-mwmbl-database -U postgres mwmbl_database
 ```
