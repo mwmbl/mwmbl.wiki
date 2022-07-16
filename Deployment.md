@@ -54,3 +54,10 @@ echo $DATABASE_URL
 ```
 docker exec -e PGPASSWORD=<PASSWORD> -it api.mwmbl.org.web.1 psql -h dokku-postgres-mwmbl-database -U postgres mwmbl_database
 ```
+
+## Setting up SSL
+
+```
+dokku plugin:install https://github.com/dokku/dokku-letsencrypt.git
+dokku letsencrypt:enable api.mwmbl.org
+```
