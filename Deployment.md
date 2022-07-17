@@ -34,6 +34,15 @@ git remote add dokku dokku@<REMOTE_DOMAIN_OR_IP_ADDRESS>:api.mwmbl.org
 git push dokku master
 ```
 This should deploy `master` to your remote machine.
+
+ - Set up storage
+```
+mkdir /data
+dokku storage:mount api.mwmbl.org /data:/app/storage
+```
+
+## Debugging
+
  - On the remote machine, check the logs to see it is working:
 ```
 dokku logs api.mwmbl.org -t
