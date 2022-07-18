@@ -2,10 +2,6 @@ If you're interested in fulfilling one of these roles, get in touch via the [mat
 
 The selection process will be a 30 minute online chat with myself (Daoud Clarke).
 
-### Fundraiser
-
-Someone who knows how to raise money for non-profits, and is willing to spend time doing this for Mwmbl. Our first goal is to get enough funding to form a non-profit, and to get enough recurring revenue to enable us to upgrade our server (currently less than €5 a month!)
-
 ### Designer
 
 A designer qualified in design who can design things. Designs will be given to the front-end developers to implement.
@@ -14,4 +10,6 @@ A designer qualified in design who can design things. Designs will be given to t
 
 Someone who can guide us on user-experience decisions and work with the designer and developers.
 
+### Back-end developers (Python, Rust)
 
+There is lots of work to do on the back-end to build Mwmbl into a web-scale search engine. Get in touch if this sounds like your kind of problem!
