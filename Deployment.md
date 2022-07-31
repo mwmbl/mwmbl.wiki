@@ -22,10 +22,10 @@ dokku domains:set-global <YOUR_IP_ADDRESS>
 dokku config:set api.mwmbl.org MWMBL_APPLICATION_KEY=<S3_APPLICATION_KEY> MWMBL_KEY_ID=<S3_KEY_ID>
 ```
 The secrets are the keys for storing data in long-term storage, which needs to implement S3 interface (currently we are using Backblaze).
- - Install and configure Postgresql:
+ - Install and configure Postgresql, ensuring to set shared memory to 1g:
 ```
 dokku plugin:install https://github.com/dokku/dokku-postgres.git postgres
-dokku postgres:create mwmbl-database
+dokku postgres:create mwmbl-database -s 1g
 dokku postgres:link mwmbl-database api.mwmbl.org
 ```
  - From your local machine, in a local copy of the git repo:
