@@ -37,21 +37,7 @@ The following list of creating & activating environments is not exhaustive. We w
 
 
 ### How do I get an instance of the mwmbl server running via Docker?
-1. Create a new folder called data in the root of the repository.
-1. Download the [index file](https://storage.googleapis.com/mwmbl/index.tinysearch) and place it the new data folder.
-1. `Run $ docker build . -t mwmbl`
-1. `Run $ docker run -p 8080:8080 mwmbl`
+TODO
 
 ### How do I get an instance of the mwmbl server running locally?
-1. You must have a working version of `python>=3.9` and `pip` available in your `PATH`. [Here's a short guide on creating environments](#how-do-i-set-up-a-local-python-virtual-environment).
-1. Clone the [Mwmbl github repo](https://github.com/mwmbl/mwmbl) and `cd` into the `mwmbl` directory.
-1. Create a new folder called data in the root of the repository.
-1. Download the [index file](https://storage.googleapis.com/mwmbl/index.tinysearch) and place it the new data folder.
-1. Install the `mwmbl` package, by running the following command:
-    ```
-    $ pip install .
-    ```
-1. Start the server, by running the following command:
-    ```
-    $ mwmbl-tinysearchengine --config config/tinysearchengine.yaml
-    ```  
+TODO
