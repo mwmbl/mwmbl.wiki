@@ -12,4 +12,4 @@ Someone who can guide us on user-experience decisions and work with the designer
 
 ### Back-end developers (Python, Rust)
 
-There is lots of work to do on the back-end to build Mwmbl into a web-scale search engine. Get in touch if this sounds like your kind of problem!
+There is lots of work to do on the back-end to build Mwmbl into a web-scale search engine. Get in touch if this sounds like your kind of problem!.
